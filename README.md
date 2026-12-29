@@ -1,40 +1,48 @@
-# Dušan Balešević (`Mark House` / `@MrHouse111`)
+# Dusan Balesevic (`Mark House` / `@MrHouse111`)
 
-**AI & Security Systems Engineer · Complex Systems & R&D Builder**  
-Nova Pazova, Serbia · [Engineering Portfolio](https://dusan-balesevic.vercel.app) · [ŠtaKlopati Partner Hub](https://dusan-balesevic.vercel.app/staklopati/) · [dusanbalesevic7@gmail.com](mailto:dusanbalesevic7@gmail.com)
-
----
-
-### Engineering & Research Profile
-
-I design and build production software ecosystems from scratch, defensive cybersecurity & OSINT tooling, parametric industrial engineering scripts, and multi-domain non-linear AI correlation engines inspired by Nikola Tesla's systemic principles.
-
-- **Meta / Facebook Whitehat Security Recognition (`Report #122212540058251853`):** Independently discovered and responsibly disclosed a cross-platform authentication bypass in WhatsApp's biometric/PIN Chat Lock pipeline (`Android 15` & `Windows 11 Desktop`), verified and patched by Meta Security.
-- **Google Developer Program (Premium Tier):** 11 verified engineering badges across *Gemini Agent Ready*, *Google Cloud Innovator*, *Intermediate AI Skills Quest*, and *Android Studio* development, alongside Google Cloud & Python Automation certifications.
-- **Non-Linear Multi-Domain AI Correlation R&D:** Experimental Python research engine evaluated across `2.5M+` historical records and `1.5M+` non-linear hypotheses spanning ~20 physical, geophysical, solar, hydrological, atmospheric, and collective-behavior domains using strict `Block-Bootstrap` synthetic-noise placebo validation.
-- **Industrial Manufacturing Background:** Former Head of Production in polymer extrusion (`100-Plast`) and Wastewater Treatment Plant Manager (`Alumil YU Industry`), bridging physical plant operations with software automation.
+**AI & Security Systems Engineer | Complex Systems & R&D Builder**  
+Location: Nova Pazova, Serbia (15 min from Belgrade)  
+Portfolio: [https://dusan-balesevic.vercel.app](https://dusan-balesevic.vercel.app) · StaKlopati Hub: [https://dusan-balesevic.vercel.app/staklopati/](https://dusan-balesevic.vercel.app/staklopati/) · Contact: [dusanbalesevic7@gmail.com](mailto:dusanbalesevic7@gmail.com)
 
 ---
 
-### Selected Public Repositories & Case Studies
+## Engineering & Research Overview
 
-| Repository | Domain | Stack & Architecture |
+I design and build production mobile and web platforms from scratch, defensive application-security research and OSINT tooling, parametric Python industrial CAD generators, and non-linear multi-domain AI correlation engines grounded in Nikola Tesla's coupled-systems philosophy.
+
+Before transitioning full-time into software architecture and AI security R&D, I managed physical industrial operations as **Head of Polymer Extrusion Production** (`100-Plast`) and **Wastewater Treatment Plant Manager** (`Alumil YU Industry A.D.`), giving my software work a direct foundation in real-world thermodynamics, process control, and factory execution.
+
+### Key Verifications & Research Milestones
+
+- **Meta / Facebook Bug Bounty Recognition (`Report #122212540058251853`):** Independently discovered and responsibly disclosed a cross-platform authentication and authorization bypass in WhatsApp's PIN/biometric Chat Lock pipeline (`Android 15` and `Windows 11 Desktop`), triaged and remediated upstream by Meta Security.
+- **Google Developer Program (Premium Tier - 11 Verified Badges):** Verified practical credentials across *Gemini Agent Ready*, *Google Cloud Innovator*, *Intermediate AI Skills Quest*, *Project IDX*, and *Android Studio*, paired with Google Cloud and Python Automation certifications.
+- **Non-Linear Cross-Domain AI Correlation Engine (`2.5M+` Data Points):** Built and validated an experimental Python discovery prototype testing `1.5M+` non-linear hypotheses across nearly 20 heterogeneous physical, geophysical, solar/geomagnetic, hydrological, barometric, and collective human-behavior domains using multi-year blind walk-forward splits and `500x Block-Bootstrap` synthetic-noise placebo controls.
+- **Production Consumer & B2B Platforms:** Architect of **StaKlopati** (live on Google Play `v5.0`, featuring a proven municipal pilot, background streaming radio, local job classifieds, and a Google-approved zero-registration Device-ID City Chat & DM architecture) and **Serbian Plastics Exchange** (`Native Kotlin Jetpack Compose` + `< 55 KB Zero-Bloat PWA`).
+
+---
+
+## Public Engineering Repositories & Technical Case Studies
+
+| Repository | Domain | Architecture & Key Artifacts |
 | :--- | :--- | :--- |
-| [**whatsapp-chat-lock-auth-bypass**](https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass) | AppSec / Meta Bug Bounty | Official Meta Whitehat Report `#122212540058251853` archive, cross-platform Android 15 + Windows 11 Desktop reproduction, and root-cause analysis. |
-| [**ai-office-multi-agent-orchestrator**](https://github.com/MrHouse111/ai-office-multi-agent-orchestrator) | Multi-Agent AI Systems | React + Vite IDE workspace and local Python execution bridge coordinating specialized Gemini & Groq engineering agents. |
-| [**ldpe-extruder-parametric-cad**](https://github.com/MrHouse111/ldpe-extruder-parametric-cad) | Mechanical & Python CAD | Parametric Python (`ReportLab` + `Pillow`) generator producing ISO A0 (`1189 x 841 mm`) technical schematics for industrial LDPE extrusion plants. |
-| [**berza-plasticara-srbije**](https://github.com/MrHouse111/berza-plasticara-srbije) | B2B Mobile & Web Platform | Native Android (`Kotlin`, `Jetpack Compose`, `Material 3`) + `<55 KB` Zero-Bloat PWA marketplace for Serbia's polymer & machinery industry. |
-| [**davenetta-ceramics**](https://github.com/MrHouse111/davenetta-ceramics) | Enterprise Web Architecture | Bilingual (`SR/EN`) B2B architectural catalog built on `Next.js 15`, `React 19`, `TypeScript`, and `Tailwind CSS v4`. |
-| [**mark-house-portfolio-2025**](https://github.com/MrHouse111/mark-house-portfolio-2025) | R&D Portfolio & Partner Hub | Source code powering [`dusan-balesevic.vercel.app`](https://dusan-balesevic.vercel.app) and the [`ŠtaKlopati Partner Hub`](https://dusan-balesevic.vercel.app/staklopati/). |
-| [**LSPD-DISCOR-BOT**](https://github.com/MrHouse111/LSPD-DISCOR-BOT) | Real-Time Operations & AI | Node.js / Discord.js v14 operations engine with dual Gemini + Groq LLM routing, voice recorder, shift analytics, and SQLite/Firestore sync. |
+| **[whatsapp-chat-lock-auth-bypass](https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass)** | AppSec / Meta Bug Bounty | Official Meta Whitehat Report `#122212540058251853` HTML archive, `CWE-287` / `CWE-863` root-cause call-flow analysis, Android 15 + Windows 11 Desktop reproduction, and defensive remediation design. |
+| **[ai-office-multi-agent-orchestrator](https://github.com/MrHouse111/ai-office-multi-agent-orchestrator)** | Multi-Agent AI Systems | Local-first React + Vite IDE workspace and Python filesystem/subprocess execution bridge coordinating 6 specialized Gemini 2.0 & Groq Llama 3.3 engineering agents with client-isolated credentials. |
+| **[ldpe-extruder-parametric-cad](https://github.com/MrHouse111/ldpe-extruder-parametric-cad)** | Mechanical & Python CAD | Deterministic Python (`ReportLab` + `Pillow`) generator producing plotter-ready ISO A0 (`1189 x 841 mm`) vector-bordered technical schematics for industrial LDPE extrusion and regranulation plants. |
+| **[berza-plasticara-srbije](https://github.com/MrHouse111/berza-plasticara-srbije)** | B2B Mobile & Web Platform | Dual-surface B2B exchange for polymer raw materials and heavy machinery: Native Android (`Kotlin`, `Jetpack Compose`, `Material 3`), declarative `firestore.rules`, and `< 55 KB` Zero-Bloat PWA. |
+| **[davenetta-ceramics](https://github.com/MrHouse111/davenetta-ceramics)** | Enterprise Web Architecture | Bilingual (`SR / EN`) corporate web platform and architectural catalog built on `Next.js 15` (App Router), `React 19`, `TypeScript`, `Tailwind CSS v4`, native `<dialog>` specs, and decoupled data repositories. |
+| **[mark-house-portfolio-2025](https://github.com/MrHouse111/mark-house-portfolio-2025)** | Static Edge Portfolio & Hub | Next.js 14 static export powering `dusan-balesevic.vercel.app`, the interactive `StaKlopati Partner Hub` mobile simulator, unit-economics projection engine, and executive R&D dossier. |
+| **[LSPD-DISCOR-BOT](https://github.com/MrHouse111/LSPD-DISCOR-BOT)** | Real-Time Operations & AI | Node.js / Discord.js v14 operations system featuring 30+ commands, dual Gemini + Groq inference, voice meeting recorder, automated shift analytics, Canvas graphics, and SQLite/Firestore persistence. |
 
-> *Note: Commercial production repositories for the **ŠtaKlopati** national gastronomy, streaming radio, and zero-registration city network platform (live on Google Play v5.0) and proprietary quantitative correlation engines are maintained privately.*
+> *Commercial production repositories for the **StaKlopati** platform (`Google Play v5.0`, backend services, and streaming infrastructure) and proprietary high-dimensional correlation engines are maintained in private repositories.*
 
 ---
 
-### Core Technical Stack
+## Technical Stack by Engineering Layer
 
-- **Languages:** `Python` · `Kotlin` · `TypeScript` · `JavaScript (ES2024)` · `SQL` · `HTML5 / CSS3`
-- **AI & Data Systems:** `Google Gemini API` · `Groq / Llama` · `Multi-Agent Orchestration (MCP)` · `Non-Linear Time-Series Validation` · `PostgreSQL / Supabase` · `SQLite`
-- **Mobile & Web Production:** `Android SDK` · `Jetpack Compose` · `Next.js 14/15` · `React 18/19` · `Tailwind CSS` · `Firebase` · `PWA`
-- **Security & Industrial Engineering:** `Authentication & Protocol Auditing` · `OSINT & Breach Forensics` · `Parametric 2D/3D Technical Schematics (ReportLab / CAD)` · `Polymer Extrusion & Process Control`
+```text
+Languages & Runtimes   : Python 3 | Kotlin | TypeScript | JavaScript (ES2024) | SQL | Bash / PowerShell
+AI & Statistical R&D   : Google Gemini API | Groq (Llama 3.3) | Multi-Agent MCP Routing | Block-Bootstrap Validation
+Mobile & Web Systems   : Android SDK | Jetpack Compose | Material 3 | Next.js 14/15 | React 18/19 | Tailwind CSS | PWA
+Data & Cloud Backends  : PostgreSQL (Supabase) | Cloud Firestore | Firebase Storage | SQLite (WAL) | Vercel Edge
+Security & Industrial  : Auth & Protocol Auditing | Deep/Dark Web OSINT | Python ReportLab ISO A0 CAD | Polymer Extrusion
+```
