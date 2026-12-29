@@ -1,54 +1,40 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=210&section=header&text=Mark%20House&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Android%20Architect%20%E2%80%A2%20AI%20Automation%20Engineer&descAlignY=60&descSize=18" width="100%" alt="Mark House Banner" />
-</div>
+# Dušan Balešević (`Mark House` / `@MrHouse111`)
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20Automation-0ea5e9?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/Mobile-Android%20%2F%20Kotlin-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/Web-Next.js%20%2F%20Node.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Web" />
-  <img src="https://img.shields.io/badge/Location-Serbia-1e293b?style=for-the-badge" alt="Location" />
-</div>
+**AI & Security Systems Engineer · Complex Systems & R&D Builder**  
+Nova Pazova, Serbia · [Engineering Portfolio](https://dusan-balesevic.vercel.app) · [ŠtaKlopati Partner Hub](https://dusan-balesevic.vercel.app/staklopati/) · [dusanbalesevic7@gmail.com](mailto:dusanbalesevic7@gmail.com)
 
 ---
 
-### About Me
+### Engineering & Research Profile
 
-I build **production-ready web platforms, native Android applications, AI-powered automation bots, and multi-agent orchestration systems**. My work bridges clean user experiences with resilient backend architectures, real-time data pipelines, and security-first engineering.
+I design and build production software ecosystems from scratch, defensive cybersecurity & OSINT tooling, parametric industrial engineering scripts, and multi-domain non-linear AI correlation engines inspired by Nikola Tesla's systemic principles.
 
-- **AI & Autonomous Systems:** Multi-agent orchestration (MCP, LLM routing, automated QA & tool governance), AI-assisted Discord & workflow bots (Gemini, Groq, NVIDIA NIM).
-- **Mobile Engineering:** Native Android apps in Kotlin & Jetpack Compose backed by Firebase and Supabase.
-- **Full-Stack Web:** High-performance Next.js, React, Node.js, and Tailwind CSS applications.
-- **Data & Quant Tooling:** Python automation bots, SQLite/PostgreSQL pipelines, and statistical analytics.
-
----
-
-### Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,nextjs,react,ts,js,nodejs,python,tailwind,firebase,supabase,postgres,sqlite,git,docker,linux" alt="Tech Stack" />
-</div>
+- **Meta / Facebook Whitehat Security Recognition (`Report #122212540058251853`):** Independently discovered and responsibly disclosed a cross-platform authentication bypass in WhatsApp's biometric/PIN Chat Lock pipeline (`Android 15` & `Windows 11 Desktop`), verified and patched by Meta Security.
+- **Google Developer Program (Premium Tier):** 11 verified engineering badges across *Gemini Agent Ready*, *Google Cloud Innovator*, *Intermediate AI Skills Quest*, and *Android Studio* development, alongside Google Cloud & Python Automation certifications.
+- **Non-Linear Multi-Domain AI Correlation R&D:** Experimental Python research engine evaluated across `2.5M+` historical records and `1.5M+` non-linear hypotheses spanning ~20 physical, geophysical, solar, hydrological, atmospheric, and collective-behavior domains using strict `Block-Bootstrap` synthetic-noise placebo validation.
+- **Industrial Manufacturing Background:** Former Head of Production in polymer extrusion (`100-Plast`) and Wastewater Treatment Plant Manager (`Alumil YU Industry`), bridging physical plant operations with software automation.
 
 ---
 
-### Featured Public Projects
+### Selected Public Repositories & Case Studies
 
-| Project | Stack | Description |
+| Repository | Domain | Stack & Architecture |
 | :--- | :--- | :--- |
-| [**LSPD-DISCOR-BOT**](https://github.com/MrHouse111/LSPD-DISCOR-BOT) | `Node.js` `Discord.js v14` `Gemini AI` `Groq` `Firebase` `SQLite` | Enterprise-grade RP organization management bot featuring 30+ slash commands, dual-LLM assistant, voice meeting recorder, automated shift/duty analytics, Canvas graphics, and music engine. |
-| [**GLORY-KOBRE-DISCORD-BOT**](https://github.com/MrHouse111/GLORY-KOBRE-DISCORD-BOT) | `Node.js` `Discord.js v14` `Gemini AI` `Firebase` `Express` | Modular community operations bot with automated voice/duty tracking, badge leaderboards, interactive ticketing, ID card workflows, and real-time Firestore sync. |
-| [**mark-house-portfolio-2025**](https://github.com/MrHouse111/mark-house-portfolio-2025) | `Next.js 14` `React 18` `Tailwind CSS` | Sleek, statically exportable developer & security researcher portfolio designed for speed and clean presentation. |
+| [**whatsapp-chat-lock-auth-bypass**](https://github.com/MrHouse111/whatsapp-chat-lock-auth-bypass) | AppSec / Meta Bug Bounty | Official Meta Whitehat Report `#122212540058251853` archive, cross-platform Android 15 + Windows 11 Desktop reproduction, and root-cause analysis. |
+| [**ai-office-multi-agent-orchestrator**](https://github.com/MrHouse111/ai-office-multi-agent-orchestrator) | Multi-Agent AI Systems | React + Vite IDE workspace and local Python execution bridge coordinating specialized Gemini & Groq engineering agents. |
+| [**ldpe-extruder-parametric-cad**](https://github.com/MrHouse111/ldpe-extruder-parametric-cad) | Mechanical & Python CAD | Parametric Python (`ReportLab` + `Pillow`) generator producing ISO A0 (`1189 x 841 mm`) technical schematics for industrial LDPE extrusion plants. |
+| [**berza-plasticara-srbije**](https://github.com/MrHouse111/berza-plasticara-srbije) | B2B Mobile & Web Platform | Native Android (`Kotlin`, `Jetpack Compose`, `Material 3`) + `<55 KB` Zero-Bloat PWA marketplace for Serbia's polymer & machinery industry. |
+| [**davenetta-ceramics**](https://github.com/MrHouse111/davenetta-ceramics) | Enterprise Web Architecture | Bilingual (`SR/EN`) B2B architectural catalog built on `Next.js 15`, `React 19`, `TypeScript`, and `Tailwind CSS v4`. |
+| [**mark-house-portfolio-2025**](https://github.com/MrHouse111/mark-house-portfolio-2025) | R&D Portfolio & Partner Hub | Source code powering [`dusan-balesevic.vercel.app`](https://dusan-balesevic.vercel.app) and the [`ŠtaKlopati Partner Hub`](https://dusan-balesevic.vercel.app/staklopati/). |
+| [**LSPD-DISCOR-BOT**](https://github.com/MrHouse111/LSPD-DISCOR-BOT) | Real-Time Operations & AI | Node.js / Discord.js v14 operations engine with dual Gemini + Groq LLM routing, voice recorder, shift analytics, and SQLite/Firestore sync. |
 
-> *Additional commercial Android, Next.js, AI agent orchestration, and quantitative analytics repositories are maintained privately.*
+> *Note: Commercial production repositories for the **ŠtaKlopati** national gastronomy, streaming radio, and zero-registration city network platform (live on Google Play v5.0) and proprietary quantitative correlation engines are maintained privately.*
 
 ---
 
-### GitHub Overview
+### Core Technical Stack
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MrHouse111&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrHouse111&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:0f172a&height=100&section=footer" width="100%" alt="Footer" />
-</div>
+- **Languages:** `Python` · `Kotlin` · `TypeScript` · `JavaScript (ES2024)` · `SQL` · `HTML5 / CSS3`
+- **AI & Data Systems:** `Google Gemini API` · `Groq / Llama` · `Multi-Agent Orchestration (MCP)` · `Non-Linear Time-Series Validation` · `PostgreSQL / Supabase` · `SQLite`
+- **Mobile & Web Production:** `Android SDK` · `Jetpack Compose` · `Next.js 14/15` · `React 18/19` · `Tailwind CSS` · `Firebase` · `PWA`
+- **Security & Industrial Engineering:** `Authentication & Protocol Auditing` · `OSINT & Breach Forensics` · `Parametric 2D/3D Technical Schematics (ReportLab / CAD)` · `Polymer Extrusion & Process Control`
